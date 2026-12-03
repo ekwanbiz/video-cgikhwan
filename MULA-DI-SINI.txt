@@ -1,0 +1,45 @@
+VIDEO CG.IKHWAN - CARA GUNA (Windows)
+=====================================
+
+A. PERSEDIAAN (SEKALI SAHAJA)
+-----------------------------
+1. Pasang Node.js versi LTS dari https://nodejs.org  -> Next sampai Finish.
+2. Pasang GitHub Desktop dari https://desktop.github.com  -> log masuk akaun ekwanbiz.
+3. Dalam GitHub Desktop: File > Clone repository > pilih "video-cgikhwan" > Clone.
+   (Ingat di mana folder itu disimpan, contoh Documents\GitHub\video-cgikhwan)
+4. Buka folder itu dalam File Explorer. Klik bar alamat di atas, taip:  cmd   tekan Enter.
+5. Dalam tetingkap hitam, taip:  npm install   tekan Enter. Tunggu sampai siap.
+
+
+B. SETIAP KALI ADA VIDEO BARU (sari kata)
+----------------------------------------
+1. Salin video dari telefon ke dalam folder "rakaman" (dalam folder projek).
+   Folder itu akan wujud selepas kali pertama anda jalankan langkah 3.
+2. Buka folder projek, klik bar alamat, taip:  cmd   tekan Enter.
+3. Taip:  npm run sedia   tekan Enter.
+   - Video dikecilkan ke public\video
+   - Sari kata Bahasa Melayu dijana (kali pertama muat turun model, sekali sahaja)
+   - Video yang sudah siap akan dilangkau
+4. Buka GitHub Desktop: tulis ringkasan (contoh "video raya"), tekan Commit, kemudian Push.
+5. Beritahu Claude apa yang anda mahu. Claude edit dan render, kemudian hantar MP4 siap.
+
+
+C. KALAU MAHU UBAH SENDIRI DALAM STUDIO
+--------------------------------------
+1. Dalam GitHub Desktop, tekan Fetch / Pull dulu (ambil versi terkini dari Claude).
+2. Buka folder projek, klik bar alamat, taip:  cmd   tekan Enter.
+3. Taip:  npm run dev   tekan Enter. Remotion Studio terbuka dalam browser.
+4. Pilih video di kiri, klik teks/elemen, ubah di panel kanan.
+5. Tekan "Render" di atas kanan. Video siap dalam folder "out".
+6. Kalau mahu Claude nampak perubahan anda: GitHub Desktop > Commit > Push.
+
+Untuk berhenti: tutup tetingkap hitam.
+
+
+NOTA
+----
+- Video mentah dalam folder "rakaman" TIDAK dihantar ke GitHub (terlalu besar).
+  Yang dihantar hanya versi kecil dalam public\video.
+- GitHub hadkan satu fail 100 MB. Kalau ada amaran saiz, pendekkan video.
+- Kali pertama render dalam Studio, Remotion muat turun pelayar khas. Itu biasa.
+- Masalah? Ambil screenshot tetingkap hitam dan hantar kepada Claude.
