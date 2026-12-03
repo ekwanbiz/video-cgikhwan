@@ -1,25 +1,13 @@
-import { loadFont } from "@remotion/fonts";
 import {
   AbsoluteFill,
   Composition,
   Easing,
   Interactive,
   interpolate,
-  staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-
-loadFont({
-  family: "Jakarta",
-  url: staticFile("fonts/plus-jakarta-sans-latin-500-normal.woff2"),
-  weight: "500",
-});
-loadFont({
-  family: "Jakarta",
-  url: staticFile("fonts/plus-jakarta-sans-latin-800-normal.woff2"),
-  weight: "800",
-});
+import { BOARD, CHALK, MARKER } from "./fonts";
 
 type Props = {
   readonly handle: string;
@@ -31,11 +19,6 @@ const clamp = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
 } as const;
-
-// Warna: hijau papan hitam sekolah + kuning kapur, supaya rasa "bilik darjah", bukan templat korporat.
-const BOARD = "#1f3d33";
-const CHALK = "#f4efe1";
-const MARKER = "#f2b632";
 
 const Handle: React.FC<{ readonly text: string }> = ({ text }) => {
   const frame = useCurrentFrame();
