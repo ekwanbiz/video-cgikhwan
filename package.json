@@ -34,6 +34,9 @@
     "sedia": "node scripts/sedia.mjs"
   },
   "allowScripts": {
-    "esbuild": false
+    "esbuild": false,
+    "onnxruntime-node": true,
+    "protobufjs": true,
+    "sharp": true
   }
 }
